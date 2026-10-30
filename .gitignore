@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+
+# raw StatsBomb events (~1.1 GB) - run src/download_statsbomb.py
+data/raw/statsbomb/
+# full Kaggle Transfermarkt files - see src/prepare_transfermarkt.py
+data/raw/transfermarkt/full/

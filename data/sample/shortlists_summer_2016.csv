@@ -1,0 +1,21 @@
+replacing,filters,player,team,age,value_eur_m,similarity,role_score,moved_summer_2016_to,fee_summer_2016_eur_m
+N'Golo Kanté,{},Idrissa Gueye,Aston Villa,26,9.0,95.5,75.5,Everton FC,8.5
+N'Golo Kanté,{},Jack Cork,Swansea City,26,4.0,89.0,60.7,,
+N'Golo Kanté,{},Étienne Capoue,Watford,27,9.0,88.4,57.7,,
+N'Golo Kanté,{},Cheik Tioté,Newcastle United,29,6.0,87.0,64.3,,
+N'Golo Kanté,{},Emre Can,Liverpool,21,18.0,85.8,59.5,,
+Jamie Vardy,{'max_age': 25},Romelu Lukaku,Everton,22,40.0,93.8,78.2,,
+Jamie Vardy,{'max_age': 25},Harry Kane,Tottenham Hotspur,22,40.0,91.8,68.8,,
+Jamie Vardy,{'max_age': 25},Aleksandar Mitrović,Newcastle United,21,14.0,86.7,57.8,,
+Jamie Vardy,{'max_age': 25},Christian Benteke,Liverpool,25,27.0,86.4,89.8,Crystal Palace,31.2
+Jamie Vardy,{'max_age': 25},Connor Wickham,Crystal Palace,22,6.0,77.5,25.2,,
+Riyad Mahrez,{'max_value_m': 10},Andros Townsend,Newcastle United,24,9.0,90.9,75.7,Crystal Palace,15.6
+Riyad Mahrez,{'max_value_m': 10},Nathan Redmond,Norwich City,21,7.5,88.5,56.5,Southampton FC,13.5
+Riyad Mahrez,{'max_value_m': 10},Junior Stanislas,AFC Bournemouth,26,4.0,88.4,68.5,,
+Riyad Mahrez,{'max_value_m': 10},Marko Arnautović,Stoke City,26,10.0,87.5,64.8,,
+Riyad Mahrez,{'max_value_m': 10},Wilfried Zaha,Crystal Palace,23,8.0,76.4,58.0,,
+John Stones,{'max_value_m': 15},Martin Škrtel,Liverpool,31,10.0,85.9,64.8,Fenerbahce,6.0
+John Stones,{'max_value_m': 15},Gabriel Paulista,Arsenal,25,12.0,85.8,54.6,,
+John Stones,{'max_value_m': 15},Martín Demichelis,Manchester City,35,2.0,82.0,69.4,RCD Espanyol Barcelona,0.0
+John Stones,{'max_value_m': 15},Per Mertesacker,Arsenal,31,13.0,81.7,41.6,,
+John Stones,{'max_value_m': 15},Ashley Williams,Swansea City,31,6.5,80.4,59.2,Everton FC,14.0
