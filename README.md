@@ -1,4 +1,4 @@
-# ⚽ Premier League Player Scouting: Who Can Replace Him?
+# Premier League Player Scouting: Who Can Replace Him?
 
 Finding, **for any departing player**, the players from other clubs who play the same way, then filtering them by age and market value, so a recruitment team starts the transfer window with a priced shortlist instead of a blank page.
 
@@ -6,7 +6,7 @@ Finding, **for any departing player**, the players from other clubs who play the
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue) ![pandas](https://img.shields.io/badge/pandas-event%20data-150458) [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://premier-league-player-scouting.streamlit.app/)
 
-🔗 **Live app:** https://premier-league-player-scouting.streamlit.app/
+**Live app:** https://premier-league-player-scouting.streamlit.app/
 
 ---
 
