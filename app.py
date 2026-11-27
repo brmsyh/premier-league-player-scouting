@@ -18,7 +18,7 @@ ROOT = Path(__file__).parent
 IMG = ROOT / "images"
 BLUE, ORANGE, GRAY, INK, MUTED = "#2a78d6", "#eb6834", "#b8b6ae", "#0b0b0b", "#52514e"
 
-st.set_page_config(page_title="Premier League Player Scouting", page_icon="⚽", layout="wide")
+st.set_page_config(page_title="Premier League Player Scouting", layout="wide")
 plt.rcParams.update({
     "figure.facecolor": "#ffffff", "axes.facecolor": "#ffffff", "axes.edgecolor": "#d7d5cd",
     "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": "#ecebe6",
@@ -75,7 +75,7 @@ st.sidebar.caption("Data: StatsBomb Open Data (events, 380 matches) and Transfer
 
 # ------------------------------------------------------------------ overview
 if page == "Overview":
-    st.title("⚽ Who can replace him?")
+    st.title("Who can replace him?")
     st.markdown(
         "A recruitment tool for the **2015/16 Premier League**. Pick a player your club is about to lose and the app "
         "ranks every outfield regular from other clubs by **how similar their playing style is**, then filters the "
@@ -106,7 +106,7 @@ if page == "Overview":
 
 # ------------------------------------------------------------------ replacement finder
 elif page == "Find a replacement":
-    st.title("🔎 Find a replacement")
+    st.title("Find a replacement")
     c1, c2, c3, c4 = st.columns([2, 1, 1, 1])
     with c1:
         target = st.selectbox("Player to replace", names, index=names.index("N'Golo Kanté"))
@@ -150,7 +150,7 @@ elif page == "Find a replacement":
 
 # ------------------------------------------------------------------ value vs performance
 elif page == "Value vs performance":
-    st.title("💶 Value vs performance")
+    st.title("Value vs performance")
     pos = st.radio("Position", list(POSITION_NAMES), format_func=POSITION_NAMES.get, horizontal=True, index=2)
     max_age = st.slider("Maximum age", 18, 36, 36)
     s = players[(players.position_group == pos) & (players.age <= max_age)]
@@ -175,7 +175,7 @@ elif page == "Value vs performance":
 
 # ------------------------------------------------------------------ stats table
 else:
-    st.title("📋 Player stats")
+    st.title("Player stats")
     st.markdown("Per-90 metrics and percentiles (within position group) for all 300 players.")
     c1, c2 = st.columns([1, 2])
     with c1:
